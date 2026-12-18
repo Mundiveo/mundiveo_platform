@@ -1,0 +1,19 @@
+# Shared base
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Public-repo specific: build output & media that never belongs in git
+dist/
+build/
+.next/
+*.mp4
+*.mov
+*.webm
+uploads/
+tmp/
+docker-compose.override.yml
